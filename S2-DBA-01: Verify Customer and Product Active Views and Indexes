@@ -1,0 +1,69 @@
+BEGIN;
+
+CREATE OR REPLACE VIEW public.customer_active AS
+SELECT
+    custno,
+    custname,
+    address,
+    payterm,
+    is_deleted,
+    stamp
+FROM public.customer
+WHERE is_deleted = false;
+
+CREATE OR REPLACE VIEW public.product_active AS
+SELECT
+    prodcode,
+    description,
+    unit,
+    is_deleted,
+    stamp
+FROM public.product
+WHERE is_deleted = false;
+
+CREATE INDEX IF NOT EXISTS idx_customer_active_custno
+ON public.customer (custno)
+WHERE is_deleted = false;
+
+CREATE INDEX IF NOT EXISTS idx_product_active_prodcode
+ON public.product (prodcode)
+WHERE is_deleted = false;
+
+COMMIT;
+
+SELECT *
+FROM public.customer_active
+ORDER BY custno;
+
+SELECT *
+FROM public.product_active
+ORDER BY prodcode;
+
+SELECT
+    (SELECT COUNT(*)
+     FROM public.customer
+     WHERE is_deleted = false) AS customer_table_count,
+
+    (SELECT COUNT(*)
+     FROM public.customer_active) AS customer_view_count,
+
+    (SELECT COUNT(*)
+     FROM public.product
+     WHERE is_deleted = false) AS product_table_count,
+
+    (SELECT COUNT(*)
+     FROM public.product_active) AS product_view_count;
+
+
+
+SELECT
+    tablename,
+    indexname,
+    indexdef
+FROM pg_indexes
+WHERE schemaname = 'public'
+  AND indexname IN (
+      'idx_customer_active_custno',
+      'idx_product_active_prodcode'
+  )
+ORDER BY tablename;
