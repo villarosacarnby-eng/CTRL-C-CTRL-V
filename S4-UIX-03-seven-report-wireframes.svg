@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2240" viewBox="0 0 1800 2240">
+<defs><style>
+text{font-family:Inter,Arial,sans-serif;fill:#252a26} .muted{fill:#6b726c} .eyebrow{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#4a6b57}
+.h1{font-size:30px;font-weight:700} .h2{font-size:19px;font-weight:700} .body{font-size:13px} .small{font-size:11px} .label{font-size:10px;font-weight:700;letter-spacing:.5px}
+.panel{fill:#fff;stroke:#e0e3da;stroke-width:1.4} .soft{fill:#eef1e9} .field{fill:#fff;stroke:#d5dacf;stroke-width:1.2} .btn{fill:#4a6b57} .btntext{fill:#fff;font-size:11px;font-weight:700}
+.line{stroke:#e5e7e0;stroke-width:1} .tag{fill:#f5f6f1;stroke:#dfe3d9;stroke-width:1}
+</style></defs>
+<rect width="1800" height="2240" fill="#f5f6f1"/>
+<rect width="1800" height="66" fill="#26382e"/>
+<text x="48" y="42" fill="#fff" font-size="20" font-weight="700">HOPE, INC. ERP</text>
+<text x="1750" y="41" fill="#dce8dc" font-size="12" text-anchor="end">S4-UIX-03 · REPORT DESIGN BOARD</text>
+<text x="56" y="118" class="eyebrow">LOW-FIDELITY WIREFRAMES · SEVEN REPORTS</text>
+<text x="56" y="158" class="h1">Reports workspace</text>
+<text x="56" y="185" class="body muted">Shared report controls and seven report layouts based on the current ERP data model and report permission codes.</text>
+
+<rect x="56" y="218" width="1688" height="118" rx="10" class="panel"/>
+<text x="82" y="250" class="h2">Choose a report</text>
+<text x="82" y="277" class="label">REPORT TYPE</text><rect x="82" y="287" width="350" height="34" rx="5" class="field"/><text x="96" y="309" class="small">Select one of seven reports ▾</text>
+<text x="455" y="277" class="label">DATE FROM</text><rect x="455" y="287" width="190" height="34" rx="5" class="field"/><text x="469" y="309" class="small muted">MM/DD/YYYY</text>
+<text x="666" y="277" class="label">DATE TO</text><rect x="666" y="287" width="190" height="34" rx="5" class="field"/><text x="680" y="309" class="small muted">MM/DD/YYYY</text>
+<text x="877" y="277" class="label">TOP N (RANKED REPORTS)</text><rect x="877" y="287" width="125" height="34" rx="5" class="field"/><text x="891" y="309" class="small">10</text>
+<rect x="1030" y="287" width="130" height="34" rx="5" class="btn"/><text x="1095" y="309" class="btntext" text-anchor="middle">View report</text>
+<rect x="1174" y="287" width="112" height="34" rx="5" class="field"/><text x="1230" y="309" class="small" text-anchor="middle">Print</text>
+<rect x="1300" y="287" width="150" height="34" rx="5" class="field"/><text x="1375" y="309" class="small" text-anchor="middle">Save as PDF</text>
+<text x="1470" y="300" class="small muted">Read-only</text>
+<rect x="56" y="370" width="824" height="405" rx="10" class="panel"/>
+<text x="80" y="406" class="eyebrow">01 · TOP SALES</text>
+<text x="80" y="436" class="h2">Rank active sales transactions by sale total</text>
+<text x="80" y="468" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="80" y="479" width="776" height="34" rx="5" class="soft"/>
+<text x="94" y="501" class="small">Date range · Top N</text>
+<rect x="80" y="540" width="776" height="34" rx="4" class="soft"/>
+<text x="89.0" y="562" class="label">RANK</text>
+<text x="199.85714285714286" y="562" class="label">TRANSACTION</text>
+<text x="310.7142857142857" y="562" class="label">SALES DATE</text>
+<text x="421.57142857142856" y="562" class="label">CUSTOMER</text>
+<text x="532.4285714285714" y="562" class="label">EMPLOYEE</text>
+<text x="643.2857142857143" y="562" class="label">TOTAL</text>
+<text x="754.1428571428571" y="562" class="label">SHARE</text>
+<line x1="80" y1="618" x2="856" y2="618" class="line"/>
+<text x="89.0" y="600" class="small">1</text>
+<text x="199.85714285714286" y="600" class="small">S-2026-000123</text>
+<text x="310.7142857142857" y="600" class="small">MM/DD/YYYY</text>
+<text x="421.57142857142856" y="600" class="small">Customer A</text>
+<text x="532.4285714285714" y="600" class="small">Employee A</text>
+<text x="643.2857142857143" y="600" class="small">₱ —</text>
+<text x="754.1428571428571" y="600" class="small">—</text>
+<text x="80" y="652" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="80" y="686" width="776" height="1" class="line"/>
+<text x="80" y="717" class="small" font-weight="700">Implemented in current reports page</text>
+<rect x="708" y="700" width="124" height="32" rx="5" class="btn"/>
+<text x="770" y="721" class="btntext" text-anchor="middle">View report</text>
+<rect x="920" y="370" width="824" height="405" rx="10" class="panel"/>
+<text x="944" y="406" class="eyebrow">02 · TOP CUSTOMERS</text>
+<text x="944" y="436" class="h2">Rank customers by total revenue</text>
+<text x="944" y="468" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="944" y="479" width="776" height="34" rx="5" class="soft"/>
+<text x="958" y="501" class="small">Date range · Top N</text>
+<rect x="944" y="540" width="776" height="34" rx="4" class="soft"/>
+<text x="953.0" y="562" class="label">RANK</text>
+<text x="1082.3333333333333" y="562" class="label">CUSTOMER NO.</text>
+<text x="1211.6666666666667" y="562" class="label">CUSTOMER NAME</text>
+<text x="1341.0" y="562" class="label">TRANSACTIONS</text>
+<text x="1470.3333333333335" y="562" class="label">REVENUE</text>
+<text x="1599.6666666666667" y="562" class="label">SHARE</text>
+<line x1="944" y1="618" x2="1720" y2="618" class="line"/>
+<text x="953.0" y="600" class="small">1</text>
+<text x="1082.3333333333333" y="600" class="small">C-0001</text>
+<text x="1211.6666666666667" y="600" class="small">Customer A</text>
+<text x="1341.0" y="600" class="small">—</text>
+<text x="1470.3333333333335" y="600" class="small">₱ —</text>
+<text x="1599.6666666666667" y="600" class="small">—</text>
+<text x="944" y="652" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="944" y="686" width="776" height="1" class="line"/>
+<text x="944" y="717" class="small" font-weight="700">Implemented in current reports page</text>
+<rect x="1572" y="700" width="124" height="32" rx="5" class="btn"/>
+<text x="1634" y="721" class="btntext" text-anchor="middle">View report</text>
+<rect x="56" y="795" width="824" height="405" rx="10" class="panel"/>
+<text x="80" y="831" class="eyebrow">03 · PRODUCT MASTER</text>
+<text x="80" y="861" class="h2">Read-only product catalogue with current status and unit</text>
+<text x="80" y="893" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="80" y="904" width="776" height="34" rx="5" class="soft"/>
+<text x="94" y="926" class="small">Status · Product code / description search</text>
+<rect x="80" y="965" width="776" height="34" rx="4" class="soft"/>
+<text x="89.0" y="987" class="label">PRODUCT CODE</text>
+<text x="244.2" y="987" class="label">DESCRIPTION</text>
+<text x="399.4" y="987" class="label">UNIT</text>
+<text x="554.5999999999999" y="987" class="label">STATUS</text>
+<text x="709.8" y="987" class="label">UPDATED AT</text>
+<line x1="80" y1="1043" x2="856" y2="1043" class="line"/>
+<text x="89.0" y="1025" class="small">P-0001</text>
+<text x="244.2" y="1025" class="small">Product description</text>
+<text x="399.4" y="1025" class="small">pcs</text>
+<text x="554.5999999999999" y="1025" class="small">Active</text>
+<text x="709.8" y="1025" class="small">MM/DD/YYYY</text>
+<text x="80" y="1077" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="80" y="1111" width="776" height="1" class="line"/>
+<text x="80" y="1142" class="small" font-weight="700">Permission code exists; report query not implemented</text>
+<rect x="708" y="1125" width="124" height="32" rx="5" class="btn"/>
+<text x="770" y="1146" class="btntext" text-anchor="middle">View report</text>
+<rect x="920" y="795" width="824" height="405" rx="10" class="panel"/>
+<text x="944" y="831" class="eyebrow">04 · TOP PRODUCTS</text>
+<text x="944" y="861" class="h2">Rank products using quantities and sales line totals</text>
+<text x="944" y="893" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="944" y="904" width="776" height="34" rx="5" class="soft"/>
+<text x="958" y="926" class="small">Date range · Top N · Product status</text>
+<rect x="944" y="965" width="776" height="34" rx="4" class="soft"/>
+<text x="953.0" y="987" class="label">RANK</text>
+<text x="1108.2" y="987" class="label">PRODUCT CODE</text>
+<text x="1263.4" y="987" class="label">PRODUCT</text>
+<text x="1418.6" y="987" class="label">QTY SOLD</text>
+<text x="1573.8" y="987" class="label">SALES AMOUNT</text>
+<line x1="944" y1="1043" x2="1720" y2="1043" class="line"/>
+<text x="953.0" y="1025" class="small">1</text>
+<text x="1108.2" y="1025" class="small">P-0001</text>
+<text x="1263.4" y="1025" class="small">Product description</text>
+<text x="1418.6" y="1025" class="small">—</text>
+<text x="1573.8" y="1025" class="small">₱ —</text>
+<text x="944" y="1077" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="944" y="1111" width="776" height="1" class="line"/>
+<text x="944" y="1142" class="small" font-weight="700">Permission code exists; report query not implemented</text>
+<rect x="1572" y="1125" width="124" height="32" rx="5" class="btn"/>
+<text x="1634" y="1146" class="btntext" text-anchor="middle">View report</text>
+<rect x="56" y="1220" width="824" height="405" rx="10" class="panel"/>
+<text x="80" y="1256" class="eyebrow">05 · ACTIVE EMPLOYEES</text>
+<text x="80" y="1286" class="h2">List employees whose current status is active</text>
+<text x="80" y="1318" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="80" y="1329" width="776" height="34" rx="5" class="soft"/>
+<text x="94" y="1351" class="small">Hire date range · Search</text>
+<rect x="80" y="1390" width="776" height="34" rx="4" class="soft"/>
+<text x="89.0" y="1412" class="label">EMPLOYEE NO.</text>
+<text x="244.2" y="1412" class="label">EMPLOYEE NAME</text>
+<text x="399.4" y="1412" class="label">HIRE DATE</text>
+<text x="554.5999999999999" y="1412" class="label">GENDER</text>
+<text x="709.8" y="1412" class="label">STATUS</text>
+<line x1="80" y1="1468" x2="856" y2="1468" class="line"/>
+<text x="89.0" y="1450" class="small">E-0001</text>
+<text x="244.2" y="1450" class="small">Employee name</text>
+<text x="399.4" y="1450" class="small">MM/DD/YYYY</text>
+<text x="554.5999999999999" y="1450" class="small">—</text>
+<text x="709.8" y="1450" class="small">Active</text>
+<text x="80" y="1502" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="80" y="1536" width="776" height="1" class="line"/>
+<text x="80" y="1567" class="small" font-weight="700">Permission code exists; report query not implemented</text>
+<rect x="708" y="1550" width="124" height="32" rx="5" class="btn"/>
+<text x="770" y="1571" class="btntext" text-anchor="middle">View report</text>
+<rect x="920" y="1220" width="824" height="405" rx="10" class="panel"/>
+<text x="944" y="1256" class="eyebrow">06 · ALL EMPLOYEES</text>
+<text x="944" y="1286" class="h2">List employee records, including inactive records</text>
+<text x="944" y="1318" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="944" y="1329" width="776" height="34" rx="5" class="soft"/>
+<text x="958" y="1351" class="small">Status · Hire date range · Search</text>
+<rect x="944" y="1390" width="776" height="34" rx="4" class="soft"/>
+<text x="953.0" y="1412" class="label">EMPLOYEE NO.</text>
+<text x="1108.2" y="1412" class="label">EMPLOYEE NAME</text>
+<text x="1263.4" y="1412" class="label">HIRE DATE</text>
+<text x="1418.6" y="1412" class="label">SEPARATION DATE</text>
+<text x="1573.8" y="1412" class="label">STATUS</text>
+<line x1="944" y1="1468" x2="1720" y2="1468" class="line"/>
+<text x="953.0" y="1450" class="small">E-0001</text>
+<text x="1108.2" y="1450" class="small">Employee name</text>
+<text x="1263.4" y="1450" class="small">MM/DD/YYYY</text>
+<text x="1418.6" y="1450" class="small">—</text>
+<text x="1573.8" y="1450" class="small">Inactive</text>
+<text x="944" y="1502" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="944" y="1536" width="776" height="1" class="line"/>
+<text x="944" y="1567" class="small" font-weight="700">Permission code exists; report query not implemented</text>
+<rect x="1572" y="1550" width="124" height="32" rx="5" class="btn"/>
+<text x="1634" y="1571" class="btntext" text-anchor="middle">View report</text>
+<rect x="56" y="1645" width="824" height="405" rx="10" class="panel"/>
+<text x="80" y="1681" class="eyebrow">07 · EMPLOYEE JOB HISTORY</text>
+<text x="80" y="1711" class="h2">Show job and department history for selected employee</text>
+<text x="80" y="1743" class="label">REPORT-SPECIFIC FILTERS</text>
+<rect x="80" y="1754" width="776" height="34" rx="5" class="soft"/>
+<text x="94" y="1776" class="small">Employee · Effective date range · Status</text>
+<rect x="80" y="1815" width="776" height="34" rx="4" class="soft"/>
+<text x="89.0" y="1837" class="label">EFFECTIVE DATE</text>
+<text x="218.33333333333334" y="1837" class="label">EMPLOYEE</text>
+<text x="347.6666666666667" y="1837" class="label">JOB</text>
+<text x="477.0" y="1837" class="label">DEPARTMENT</text>
+<text x="606.3333333333334" y="1837" class="label">ANNUAL SALARY</text>
+<text x="735.6666666666667" y="1837" class="label">STATUS</text>
+<line x1="80" y1="1893" x2="856" y2="1893" class="line"/>
+<text x="89.0" y="1875" class="small">MM/DD/YYYY</text>
+<text x="218.33333333333334" y="1875" class="small">Employee name</text>
+<text x="347.6666666666667" y="1875" class="small">Job title</text>
+<text x="477.0" y="1875" class="small">Department</text>
+<text x="606.3333333333334" y="1875" class="small">₱ —</text>
+<text x="735.6666666666667" y="1875" class="small">Active</text>
+<text x="80" y="1927" class="small muted">Preview row only · Values shown as placeholders</text>
+<rect x="80" y="1961" width="776" height="1" class="line"/>
+<text x="80" y="1992" class="small" font-weight="700">Permission code exists; report query not implemented</text>
+<rect x="708" y="1975" width="124" height="32" rx="5" class="btn"/>
+<text x="770" y="1996" class="btntext" text-anchor="middle">View report</text>
+<rect x="920" y="1645" width="824" height="405" rx="10" class="panel"/>
+<text x="948" y="1682" class="eyebrow">REPORT BEHAVIOR &amp; DESIGN NOTES</text>
+<text x="948" y="1722" class="h2">Shared report experience</text>
+<text x="948" y="1760" class="body">• Reports are read-only and generated on demand.</text>
+<text x="948" y="1792" class="body">• Print and Save as PDF actions apply to the generated preview.</text>
+<text x="948" y="1824" class="body">• Date filters should validate that From is not after To.</text>
+<text x="948" y="1856" class="body">• Ranked reports use Top N; directory reports use status/search filters.</text>
+<text x="948" y="1888" class="body">• Employee Job History requires selecting an employee.</text>
+<line x1="948" y1="1920" x2="1716" y2="1920" class="line"/>
+<text x="948" y="1954" class="small" font-weight="700">SOURCE ALIGNMENT</text>
+<text x="948" y="1980" class="small muted">Current app implements Top Sales and Top Customers only. The other five report layouts</text>
+<text x="948" y="2000" class="small muted">are design proposals based on report permission codes and existing database tables.</text>
+<text x="948" y="2020" class="small muted">No new report query or data values are claimed to exist.</text>
+<text x="56" y="2120" class="small muted">Hope, Inc. ERP · Internal design reference · S4-UIX-03</text>
+</svg>
