@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs><style>
+text{font-family:Inter,Arial,sans-serif;fill:#252a26}.muted{fill:#6b726c}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#4a6b57}
+.h1{font-size:29px;font-weight:700}.h2{font-size:18px;font-weight:700}.body{font-size:13px}.small{font-size:11px}.label{font-size:10px;font-weight:700;letter-spacing:.5px}
+.panel{fill:#fff;stroke:#e0e3da;stroke-width:1.4}.soft{fill:#eef1e9}.field{fill:#fff;stroke:#d5dacf;stroke-width:1.2}.line{stroke:#e5e7e0;stroke-width:1}
+</style></defs>
+<rect width="1600" height="1120" fill="#f5f6f1"/>
+<rect width="1600" height="64" fill="#26382e"/>
+<text x="48" y="40" fill="#fff" font-size="20" font-weight="700">HOPE, INC. ERP</text>
+<text x="1552" y="39" fill="#dce8dc" font-size="12" text-anchor="end">S4-UIX-03 · AUDIT VIEWER CONCEPT</text>
+<text x="56" y="110" class="eyebrow">LOW-FIDELITY WIREFRAME</text>
+<text x="56" y="150" class="h1">Record audit details</text>
+<text x="56" y="176" class="body muted">A read-only view of the latest row-level update metadata available in the current database.</text>
+<rect x="56" y="210" width="1488" height="150" rx="10" class="panel"/>
+<text x="84" y="246" class="h2">Find a record</text>
+<text x="84" y="278" class="label">MODULE / TABLE</text>
+<rect x="84" y="290" width="250" height="42" rx="6" class="field"/><text x="100" y="317" class="body muted">Select module ▾</text>
+<text x="360" y="278" class="label">RECORD ID / REFERENCE</text>
+<rect x="360" y="290" width="320" height="42" rx="6" class="field"/><text x="376" y="317" class="body muted">Enter record identifier</text>
+<text x="706" y="278" class="label">UPDATED BY</text>
+<rect x="706" y="290" width="260" height="42" rx="6" class="field"/><text x="722" y="317" class="body muted">Search user</text>
+<text x="992" y="278" class="label">UPDATED DATE FROM / TO</text>
+<rect x="992" y="290" width="200" height="42" rx="6" class="field"/><text x="1008" y="317" class="body muted">From date</text>
+<rect x="1204" y="290" width="200" height="42" rx="6" class="field"/><text x="1220" y="317" class="body muted">To date</text>
+<rect x="1420" y="290" width="96" height="42" rx="6" fill="#4a6b57"/><text x="1468" y="317" fill="#fff" class="small" font-weight="700" text-anchor="middle">Search</text>
+<rect x="56" y="386" width="1488" height="390" rx="10" class="panel"/>
+<text x="84" y="426" class="h2">Audit metadata results</text>
+<text x="84" y="450" class="small muted">Latest update information for matching records</text>
+<rect x="84" y="474" width="1432" height="42" rx="5" class="soft"/>
+<text x="102" y="500" class="label">MODULE</text><text x="260" y="500" class="label">RECORD</text><text x="520" y="500" class="label">LAST UPDATED</text><text x="770" y="500" class="label">UPDATED BY</text><text x="1040" y="500" class="label">STATUS</text><text x="1220" y="500" class="label">ACTION</text>
+<line x1="84" y1="568" x2="1516" y2="568" class="line"/>
+<text x="102" y="548" class="body">Sales</text><text x="260" y="548" class="body">S-2026-000123</text><text x="520" y="548" class="body">MM/DD/YYYY 00:00</text><text x="770" y="548" class="body">User name</text><text x="1040" y="548" class="body">Active</text><text x="1220" y="548" class="body" fill="#4a6b57">View details →</text>
+<line x1="84" y1="620" x2="1516" y2="620" class="line"/>
+<text x="102" y="600" class="body">Customers</text><text x="260" y="600" class="body">C-0001</text><text x="520" y="600" class="body">MM/DD/YYYY 00:00</text><text x="770" y="600" class="body">User name</text><text x="1040" y="600" class="body">Active</text><text x="1220" y="600" class="body" fill="#4a6b57">View details →</text>
+<line x1="84" y1="672" x2="1516" y2="672" class="line"/>
+<text x="102" y="652" class="body">Products</text><text x="260" y="652" class="body">P-0001</text><text x="520" y="652" class="body">MM/DD/YYYY 00:00</text><text x="770" y="652" class="body">User name</text><text x="1040" y="652" class="body">Inactive</text><text x="1220" y="652" class="body" fill="#4a6b57">View details →</text>
+<text x="84" y="736" class="small muted">Pagination: ‹ Previous     1     2     3     Next ›</text>
+<rect x="56" y="800" width="1488" height="250" rx="10" class="panel"/>
+<text x="84" y="840" class="h2">Record detail panel</text>
+<text x="84" y="866" class="small muted">Example of fields available for a selected record</text>
+<rect x="84" y="890" width="680" height="124" rx="7" class="soft"/>
+<text x="108" y="922" class="label">UPDATED AT</text><text x="108" y="949" class="body">Timestamp from updated_at</text>
+<text x="108" y="980" class="label">UPDATED BY</text><text x="108" y="1004" class="body">Name from updated_by_name</text>
+<rect x="790" y="890" width="726" height="124" rx="7" fill="#fff8e8" stroke="#ead9ad"/>
+<text x="814" y="922" class="label">AUDIT SCOPE LIMITATION</text>
+<text x="814" y="950" class="small">The current schema stores the latest updated_at, updated_by and updated_by_name</text>
+<text x="814" y="972" class="small">on records. It does not contain a separate immutable event log or before/after</text>
+<text x="814" y="994" class="small">change history. This design must not be treated as a full audit trail.</text>
+<text x="56" y="1084" class="small muted">Design proposal only · No audit viewer or historical event log is implemented in the supplied source.</text>
+</svg>
