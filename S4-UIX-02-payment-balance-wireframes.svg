@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160">
+<defs><style>
+text{font-family:Inter,Arial,sans-serif;fill:#252a26}.muted{fill:#6b726c}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#4a6b57}
+.h1{font-size:27px;font-weight:700}.h2{font-size:17px;font-weight:700}.body{font-size:13px}.small{font-size:11px}.label{font-size:11px;font-weight:700}.tiny{font-size:10px}
+.panel{fill:#fff;stroke:#e2e3d9;stroke-width:1.4}.field{fill:#fff;stroke:#d7dbd1;stroke-width:1.2}.readonly{fill:#eef0e8;stroke:#d7dbd1;stroke-width:1.1}.green{fill:#4a6b57}.white{fill:#fff}.line{stroke:#e2e3d9;stroke-width:1}
+</style></defs>
+<rect width="1600" height="1160" fill="#f6f6f0"/>
+<rect width="1600" height="64" fill="#26382e"/>
+<text x="48" y="40" fill="#fff" font-size="20" font-weight="700">HOPE, INC. <tspan fill="#c8d7ca" font-weight="400">ERP</tspan></text>
+<text x="1552" y="39" fill="#dce8dc" font-size="12" text-anchor="end">SALES MODULE · WIREFRAME CONCEPT</text>
+<text x="54" y="105" class="eyebrow">S4-UIX-02 · LOW-FIDELITY DESIGN</text>
+<text x="54" y="141" class="h1">Payment and customer balance</text>
+<text x="54" y="165" class="body muted">Two proposed screens · payment capture and account balance review</text>
+<!-- screen 1 -->
+<rect x="48" y="194" width="736" height="900" rx="12" class="panel"/>
+<text x="76" y="232" class="eyebrow">SCREEN A · PAYMENT ENTRY</text>
+<text x="76" y="269" class="h1">Record payment</text>
+<text x="76" y="292" class="body muted">Record a customer payment against an existing sale.</text>
+<rect x="76" y="316" width="680" height="105" rx="8" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="98" y="346" class="label">SELECTED TRANSACTION</text>
+<text x="98" y="376" font-size="18" font-weight="700">S-2026-000123</text>
+<text x="98" y="399" class="small muted">Customer: Sample Customer · Sale date: MM/DD/YYYY</text>
+<text x="98" y="458" class="h2">Payment details</text>
+<text x="98" y="493" class="label">Customer *</text>
+<rect x="98" y="504" width="300" height="44" rx="6" class="field"/><text x="114" y="532" class="body muted">Select customer</text>
+<text x="426" y="493" class="label">Transaction *</text>
+<rect x="426" y="504" width="306" height="44" rx="6" class="field"/><text x="442" y="532" class="body muted">Select unpaid / partly paid sale</text>
+<text x="98" y="581" class="label">Payment date *</text>
+<rect x="98" y="592" width="300" height="44" rx="6" class="field"/><text x="114" y="620" class="body">MM / DD / YYYY</text>
+<text x="426" y="581" class="label">Payment method *</text>
+<rect x="426" y="592" width="306" height="44" rx="6" class="field"/><text x="442" y="620" class="body muted">Select method</text>
+<text x="98" y="669" class="label">Amount received *</text>
+<rect x="98" y="680" width="300" height="44" rx="6" class="field"/><text x="114" y="708" class="body">₱ 0.00</text>
+<text x="426" y="669" class="label">Reference number</text>
+<rect x="426" y="680" width="306" height="44" rx="6" class="field"/><text x="442" y="708" class="body muted">Enter reference, if applicable</text>
+<text x="98" y="758" class="label">Notes</text>
+<rect x="98" y="769" width="634" height="90" rx="6" class="field"/><text x="114" y="797" class="body muted">Optional payment notes</text>
+<rect x="98" y="883" width="634" height="65" rx="7" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="118" y="909" class="small muted">Payment allocation preview</text>
+<text x="118" y="933" class="body">Sale total: ₱ —</text><text x="345" y="933" class="body">Amount paid: ₱ —</text><text x="590" y="933" class="body" font-weight="700">Balance: ₱ —</text>
+<rect x="438" y="976" width="134" height="42" rx="6" class="field"/><text x="505" y="1002" class="body" text-anchor="middle" font-weight="700">Cancel</text>
+<rect x="586" y="976" width="146" height="42" rx="6" class="green"/><text x="659" y="1002" class="white body" text-anchor="middle" font-weight="700">Save payment</text>
+<text x="98" y="1051" class="tiny muted">Proposed screen: payment method, receipt/reference and payment ledger are not present in current schema.</text>
+<!-- screen 2 -->
+<rect x="816" y="194" width="736" height="900" rx="12" class="panel"/>
+<text x="844" y="232" class="eyebrow">SCREEN B · CUSTOMER BALANCE</text>
+<text x="844" y="269" class="h1">Customer balance</text>
+<text x="844" y="292" class="body muted">Review outstanding amounts and payment activity by customer.</text>
+<text x="844" y="342" class="label">CUSTOMER *</text>
+<rect x="844" y="353" width="430" height="44" rx="6" class="field"/><text x="860" y="381" class="body muted">Search or select customer</text>
+<rect x="1290" y="353" width="234" height="44" rx="6" class="field"/><text x="1407" y="381" class="body" text-anchor="middle">View balance</text>
+<!-- metric cards -->
+<rect x="844" y="420" width="210" height="108" rx="8" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="864" y="449" class="small muted">TOTAL SALES</text><text x="864" y="490" font-size="23" font-weight="700">₱ —</text>
+<rect x="1068" y="420" width="210" height="108" rx="8" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="1088" y="449" class="small muted">TOTAL PAID</text><text x="1088" y="490" font-size="23" font-weight="700">₱ —</text>
+<rect x="1292" y="420" width="232" height="108" rx="8" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="1312" y="449" class="small muted">OUTSTANDING BALANCE</text><text x="1312" y="490" font-size="23" font-weight="700">₱ —</text>
+<text x="844" y="577" class="h2">Sales and balance summary</text>
+<rect x="844" y="596" width="680" height="38" rx="4" fill="#eef0e8"/>
+<text x="860" y="620" class="label">TRANSACTION</text><text x="1080" y="620" class="label">SALE DATE</text><text x="1200" y="620" class="label">SALE TOTAL</text><text x="1350" y="620" class="label">BALANCE</text>
+<line x1="844" y1="678" x2="1524" y2="678" class="line"/>
+<text x="860" y="661" class="body muted">S-2026-000123</text><text x="1080" y="661" class="body muted">MM/DD/YYYY</text><text x="1200" y="661" class="body muted">₱ —</text><text x="1350" y="661" class="body muted">₱ —</text>
+<line x1="844" y1="721" x2="1524" y2="721" class="line"/>
+<text x="860" y="704" class="body muted">S-2026-000124</text><text x="1080" y="704" class="body muted">MM/DD/YYYY</text><text x="1200" y="704" class="body muted">₱ —</text><text x="1350" y="704" class="body muted">₱ —</text>
+<text x="844" y="765" class="h2">Payment history</text>
+<rect x="844" y="784" width="680" height="38" rx="4" fill="#eef0e8"/>
+<text x="860" y="808" class="label">PAYMENT DATE</text><text x="1055" y="808" class="label">TRANSACTION</text><text x="1270" y="808" class="label">METHOD</text><text x="1410" y="808" class="label">AMOUNT</text>
+<line x1="844" y1="865" x2="1524" y2="865" class="line"/>
+<text x="860" y="848" class="body muted">MM/DD/YYYY</text><text x="1055" y="848" class="body muted">S-2026-000123</text><text x="1270" y="848" class="body muted">—</text><text x="1410" y="848" class="body muted">₱ —</text>
+<rect x="844" y="894" width="680" height="80" rx="7" fill="#f1f3ed" stroke="#e2e3d9"/>
+<text x="864" y="921" class="small" font-weight="700">CUSTOMER PAYMENT TERMS</text>
+<text x="864" y="949" class="body">Net 30 / COD / Prepaid</text>
+<text x="844" y="1011" class="tiny muted">Proposed screen: paid totals, balances and payment history require a payment ledger and agreed balance rules.</text>
+<!-- note -->
+<rect x="48" y="1110" width="1504" height="34" rx="6" fill="#fff8e8" stroke="#ead9ad"/>
+<text x="66" y="1132" class="small">Design note: current source supports customer payment terms only. Payment recording, allocation, and outstanding-balance calculations need backend/database design before implementation.</text>
+</svg>
