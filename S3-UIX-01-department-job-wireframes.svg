@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+<defs>
+  <style>
+    .bg{fill:#f3f4ef}.panel{fill:#fff;stroke:#d9ded6;stroke-width:2}.sidebar{fill:#26382e}
+    .muted{fill:#778078;font:16px Inter,Arial,sans-serif}.body{fill:#303832;font:17px Inter,Arial,sans-serif}
+    .small{fill:#68736b;font:14px Inter,Arial,sans-serif}.tiny{fill:#788179;font:12px Inter,Arial,sans-serif}
+    .heading{fill:#252a26;font:700 27px Inter,Arial,sans-serif}.subheading{fill:#252a26;font:600 18px Inter,Arial,sans-serif}
+    .white{fill:#fff;font:600 15px Inter,Arial,sans-serif}.nav{fill:#e4eae3;font:15px Inter,Arial,sans-serif}
+    .btn{fill:#4a6b57}.btntext{fill:#fff;font:600 15px Inter,Arial,sans-serif}
+    .line{stroke:#e2e3d9;stroke-width:1.5}.active{fill:#dce8dc}.activeText{fill:#26382e;font:600 14px Inter,Arial,sans-serif}
+    .tab{fill:#68736b;font:600 15px Inter,Arial,sans-serif}.tabActive{fill:#26382e;font:700 15px Inter,Arial,sans-serif}
+    .label{fill:#6b726c;font:13px Inter,Arial,sans-serif}.value{fill:#303832;font:15px Inter,Arial,sans-serif}
+    .tag{fill:#e5eee5}.tagtext{fill:#3d5a49;font:600 13px Inter,Arial,sans-serif}
+  </style>
+</defs>
+<rect width="1800" height="1120" class="bg"/>
+<text x="60" y="58" class="heading" font-size="32">SPRINT 3 · UI/UX WIREFRAMES</text>
+<text x="60" y="88" class="muted">S3-UIX-01 · Department and Job Management</text>
+<text x="1740" y="62" text-anchor="end" class="small">Hope, Inc. ERP · Desktop layout</text>
+
+<!-- Department screen -->
+<rect x="55" y="125" width="825" height="900" rx="12" class="panel"/>
+<rect x="55" y="125" width="190" height="900" rx="12" class="sidebar"/>
+<rect x="230" y="125" width="15" height="900" fill="#26382e"/>
+<text x="82" y="170" class="white" font-size="19">HOPE, INC.</text>
+<text x="82" y="198" class="tiny" fill="#c7d3c8">ENTERPRISE RESOURCE PLANNING</text>
+<line x1="78" y1="222" x2="220" y2="222" stroke="#52675a"/>
+<text x="82" y="270" class="nav">Dashboard</text>
+<text x="82" y="320" class="nav">Customers</text>
+<text x="82" y="370" class="nav">Products</text>
+<rect x="70" y="395" width="160" height="42" rx="7" fill="#4a6b57"/>
+<text x="92" y="422" class="white">Human Resources</text>
+<text x="98" y="470" class="nav">Employees</text>
+<text x="98" y="510" class="nav">Jobs</text>
+<rect x="85" y="527" width="140" height="37" rx="6" fill="#dce8dc"/>
+<text x="101" y="551" class="activeText">Departments</text>
+<text x="82" y="1000" class="tiny" fill="#c7d3c8">ADMIN WORKSPACE</text>
+
+<text x="280" y="172" class="small">Human Resources / Departments</text>
+<text x="280" y="215" class="heading">Departments</text>
+<text x="280" y="245" class="small">Manage the departments in your organization.</text>
+<rect x="690" y="183" width="160" height="44" rx="7" class="btn"/>
+<text x="770" y="211" text-anchor="middle" class="btntext">+ Add department</text>
+<!-- tabs -->
+<line x1="280" y1="280" x2="850" y2="280" class="line"/>
+<text x="290" y="310" class="tab">Employees</text>
+<text x="390" y="310" class="tab">Jobs</text>
+<text x="450" y="310" class="tabActive">Departments</text>
+<line x1="450" y1="320" x2="552" y2="320" stroke="#4a6b57" stroke-width="3"/>
+<!-- toolbar -->
+<rect x="280" y="350" width="335" height="46" rx="7" fill="#fff" stroke="#d9ded6"/>
+<circle cx="303" cy="373" r="8" fill="none" stroke="#7a847c" stroke-width="2"/>
+<line x1="309" y1="379" x2="316" y2="386" stroke="#7a847c" stroke-width="2"/>
+<text x="330" y="379" class="small">Search department code or name</text>
+<rect x="635" y="350" width="215" height="46" rx="7" fill="#eef0e8"/>
+<rect x="640" y="355" width="65" height="36" rx="5" class="active"/>
+<text x="672" y="378" text-anchor="middle" class="activeText">Active</text>
+<text x="744" y="378" text-anchor="middle" class="small">Inactive</text>
+<text x="817" y="378" text-anchor="middle" class="small">All</text>
+<!-- table -->
+<rect x="280" y="420" width="570" height="390" rx="8" fill="#fff" stroke="#d9ded6"/>
+<rect x="280" y="420" width="570" height="52" rx="8" fill="#f6f6f0"/>
+<text x="300" y="452" class="label" font-weight="700">DEPARTMENT CODE</text>
+<text x="455" y="452" class="label" font-weight="700">DEPARTMENT NAME</text>
+<text x="655" y="452" class="label" font-weight="700">STATUS</text>
+<text x="740" y="452" class="label" font-weight="700">STAMP</text>
+<line x1="280" y1="472" x2="850" y2="472" class="line"/>
+<text x="300" y="512" class="value">DEPT-001</text><text x="455" y="512" class="value">Human Resources</text><rect x="650" y="490" width="62" height="27" rx="13" class="tag"/><text x="681" y="508" text-anchor="middle" class="tagtext">Active</text><text x="740" y="512" class="small">Updated</text>
+<line x1="280" y1="535" x2="850" y2="535" class="line"/>
+<text x="300" y="575" class="value">DEPT-002</text><text x="455" y="575" class="value">Finance</text><rect x="650" y="553" width="62" height="27" rx="13" class="tag"/><text x="681" y="571" text-anchor="middle" class="tagtext">Active</text><text x="740" y="575" class="small">Updated</text>
+<line x1="280" y1="598" x2="850" y2="598" class="line"/>
+<text x="300" y="638" class="value">DEPT-003</text><text x="455" y="638" class="value">Operations</text><rect x="650" y="616" width="62" height="27" rx="13" class="tag"/><text x="681" y="634" text-anchor="middle" class="tagtext">Active</text><text x="740" y="638" class="small">Updated</text>
+<line x1="280" y1="661" x2="850" y2="661" class="line"/>
+<text x="300" y="701" class="value">DEPT-004</text><text x="455" y="701" class="value">Information Technology</text><rect x="650" y="679" width="62" height="27" rx="13" class="tag"/><text x="681" y="697" text-anchor="middle" class="tagtext">Active</text><text x="740" y="701" class="small">Updated</text>
+<text x="300" y="780" class="small">Rows are populated from department records.</text>
+<line x1="280" y1="830" x2="850" y2="830" class="line"/>
+<text x="300" y="865" class="small">Showing records</text>
+<text x="690" y="865" class="small">‹ Previous</text><text x="790" y="865" class="small">Next ›</text>
+<rect x="280" y="900" width="570" height="75" rx="8" fill="#dce8dc"/>
+<text x="300" y="930" class="activeText">Department note</text>
+<text x="300" y="953" class="small">Inactive departments remain linked to existing job histories and cannot be</text>
+<text x="300" y="970" class="small">selected for a new assignment.</text>
+
+<!-- Job screen -->
+<rect x="920" y="125" width="825" height="900" rx="12" class="panel"/>
+<rect x="920" y="125" width="190" height="900" rx="12" class="sidebar"/>
+<rect x="1095" y="125" width="15" height="900" fill="#26382e"/>
+<text x="947" y="170" class="white" font-size="19">HOPE, INC.</text>
+<text x="947" y="198" class="tiny" fill="#c7d3c8">ENTERPRISE RESOURCE PLANNING</text>
+<line x1="943" y1="222" x2="1085" y2="222" stroke="#52675a"/>
+<text x="947" y="270" class="nav">Dashboard</text>
+<text x="947" y="320" class="nav">Customers</text>
+<text x="947" y="370" class="nav">Products</text>
+<rect x="935" y="395" width="160" height="42" rx="7" fill="#4a6b57"/>
+<text x="957" y="422" class="white">Human Resources</text>
+<text x="963" y="470" class="nav">Employees</text>
+<rect x="950" y="485" width="140" height="37" rx="6" fill="#dce8dc"/>
+<text x="966" y="509" class="activeText">Jobs</text>
+<text x="963" y="558" class="nav">Departments</text>
+<text x="947" y="1000" class="tiny" fill="#c7d3c8">ADMIN WORKSPACE</text>
+
+<text x="1145" y="172" class="small">Human Resources / Jobs</text>
+<text x="1145" y="215" class="heading">Jobs</text>
+<text x="1145" y="245" class="small">Manage reusable job definitions for employee histories.</text>
+<rect x="1555" y="183" width="160" height="44" rx="7" class="btn"/>
+<text x="1635" y="211" text-anchor="middle" class="btntext">+ Add job</text>
+<line x1="1145" y1="280" x2="1715" y2="280" class="line"/>
+<text x="1155" y="310" class="tab">Employees</text>
+<text x="1255" y="310" class="tabActive">Jobs</text>
+<text x="1310" y="310" class="tab">Departments</text>
+<line x1="1255" y1="320" x2="1300" y2="320" stroke="#4a6b57" stroke-width="3"/>
+<rect x="1145" y="350" width="335" height="46" rx="7" fill="#fff" stroke="#d9ded6"/>
+<circle cx="1168" cy="373" r="8" fill="none" stroke="#7a847c" stroke-width="2"/>
+<line x1="1174" y1="379" x2="1181" y2="386" stroke="#7a847c" stroke-width="2"/>
+<text x="1195" y="379" class="small">Search job code or description</text>
+<rect x="1500" y="350" width="215" height="46" rx="7" fill="#eef0e8"/>
+<rect x="1505" y="355" width="65" height="36" rx="5" class="active"/>
+<text x="1537" y="378" text-anchor="middle" class="activeText">Active</text>
+<text x="1609" y="378" text-anchor="middle" class="small">Inactive</text>
+<text x="1682" y="378" text-anchor="middle" class="small">All</text>
+<rect x="1145" y="420" width="570" height="390" rx="8" fill="#fff" stroke="#d9ded6"/>
+<rect x="1145" y="420" width="570" height="52" rx="8" fill="#f6f6f0"/>
+<text x="1165" y="452" class="label" font-weight="700">JOB CODE</text>
+<text x="1325" y="452" class="label" font-weight="700">JOB DESCRIPTION</text>
+<text x="1530" y="452" class="label" font-weight="700">STATUS</text>
+<text x="1620" y="452" class="label" font-weight="700">STAMP</text>
+<line x1="1145" y1="472" x2="1715" y2="472" class="line"/>
+<text x="1165" y="512" class="value">JOB-001</text><text x="1325" y="512" class="value">HR Manager</text><rect x="1525" y="490" width="62" height="27" rx="13" class="tag"/><text x="1556" y="508" text-anchor="middle" class="tagtext">Active</text><text x="1620" y="512" class="small">Updated</text>
+<line x1="1145" y1="535" x2="1715" y2="535" class="line"/>
+<text x="1165" y="575" class="value">JOB-002</text><text x="1325" y="575" class="value">Accountant</text><rect x="1525" y="553" width="62" height="27" rx="13" class="tag"/><text x="1556" y="571" text-anchor="middle" class="tagtext">Active</text><text x="1620" y="575" class="small">Updated</text>
+<line x1="1145" y1="598" x2="1715" y2="598" class="line"/>
+<text x="1165" y="638" class="value">JOB-003</text><text x="1325" y="638" class="value">Software Developer</text><rect x="1525" y="616" width="62" height="27" rx="13" class="tag"/><text x="1556" y="634" text-anchor="middle" class="tagtext">Active</text><text x="1620" y="638" class="small">Updated</text>
+<line x1="1145" y1="661" x2="1715" y2="661" class="line"/>
+<text x="1165" y="701" class="value">JOB-004</text><text x="1325" y="701" class="value">Operations Supervisor</text><rect x="1525" y="679" width="62" height="27" rx="13" class="tag"/><text x="1556" y="697" text-anchor="middle" class="tagtext">Active</text><text x="1620" y="701" class="small">Updated</text>
+<text x="1165" y="780" class="small">Rows are populated from job records.</text>
+<line x1="1145" y1="830" x2="1715" y2="830" class="line"/>
+<text x="1165" y="865" class="small">Showing records</text>
+<text x="1555" y="865" class="small">‹ Previous</text><text x="1655" y="865" class="small">Next ›</text>
+<rect x="1145" y="900" width="570" height="75" rx="8" fill="#dce8dc"/>
+<text x="1165" y="930" class="activeText">Job note</text>
+<text x="1165" y="953" class="small">Making a job inactive keeps existing job histories. Authorized administrators</text>
+<text x="1165" y="970" class="small">can restore inactive job definitions.</text>
+<text x="60" y="1080" class="tiny">Low-fidelity structure based on current hr-departments.html, hr-jobs.html, pages.js and style.css. Example rows are illustrative placeholders, not live database records.</text>
+</svg>
