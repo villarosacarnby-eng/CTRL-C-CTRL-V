@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+  <style>
+    text{font-family:Inter,Arial,sans-serif;fill:#252a26}
+    .muted{fill:#6b726c}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;fill:#4a6b57}
+    .h1{font-size:30px;font-weight:700}.h2{font-size:18px;font-weight:700}.body{font-size:14px}
+    .small{font-size:12px}.label{font-size:12px;font-weight:700}.tiny{font-size:10px}
+    .panel{fill:#fff;stroke:#e2e3d9;stroke-width:1.5}.input{fill:#fff;stroke:#d7dbd1;stroke-width:1.4}
+    .readonly{fill:#eef0e8;stroke:#d7dbd1;stroke-width:1.2}.btn{fill:#4a6b57}.btntext{fill:#fff;font-size:13px;font-weight:700}
+    .outline{fill:#fff;stroke:#d7dbd1;stroke-width:1.4}.line{stroke:#e2e3d9;stroke-width:1}
+  </style>
+</defs>
+<rect width="1600" height="1120" fill="#f6f6f0"/>
+<rect x="0" y="0" width="1600" height="66" fill="#26382e"/>
+<text x="54" y="41" fill="#fff" font-size="20" font-weight="700">HOPE, INC. <tspan fill="#c8d7ca" font-weight="400">ERP</tspan></text>
+<text x="1540" y="40" fill="#dce8dc" font-size="12" text-anchor="end">SALES MODULE · WIREFRAME</text>
+<text x="64" y="112" class="eyebrow">S4-UIX-01 · LOW-FIDELITY DESIGN</text>
+<text x="64" y="151" class="h1">New Sale / Edit Sale</text>
+<text x="64" y="178" class="body muted">Desktop layout · Sales header and repeatable product line items</text>
+<rect x="64" y="207" width="1472" height="850" rx="12" class="panel"/>
+<text x="96" y="249" class="eyebrow">WORKSPACE / SALES / NEW SALE</text>
+<text x="96" y="286" class="h1">New sale</text>
+<text x="96" y="311" class="body muted">Enter sale information and add product lines to begin.</text>
+<rect x="1340" y="260" width="160" height="42" rx="7" class="outline"/>
+<text x="1420" y="286" class="body" text-anchor="middle" font-weight="700">View all sales</text>
+<!-- sale information -->
+<rect x="96" y="342" width="1408" height="190" rx="9" class="panel"/>
+<text x="124" y="378" class="h2">Sale information</text>
+<text x="124" y="402" class="small muted">Existing customer and employee records only. Transaction numbers are generated automatically.</text>
+<!-- fields row -->
+<text x="124" y="441" class="label">Transaction number · Read only</text>
+<rect x="124" y="452" width="300" height="46" rx="6" class="readonly"/>
+<text x="140" y="481" class="body muted">Auto-generated</text>
+<text x="458" y="441" class="label">Sales date *</text>
+<rect x="458" y="452" width="300" height="46" rx="6" class="input"/>
+<text x="474" y="481" class="body">MM / DD / YYYY</text>
+<text x="792" y="441" class="label">Customer *</text>
+<rect x="792" y="452" width="300" height="46" rx="6" class="input"/>
+<text x="808" y="481" class="body muted">Select customer</text>
+<text x="1126" y="441" class="label">Employee *</text>
+<rect x="1126" y="452" width="350" height="46" rx="6" class="input"/>
+<text x="1142" y="481" class="body muted">Select employee</text>
+<!-- product lines -->
+<rect x="96" y="552" width="1408" height="395" rx="9" class="panel"/>
+<text x="124" y="590" class="h2">Product lines</text>
+<text x="124" y="614" class="small muted">Unit prices resolve from the latest effective, active price on the sales date.</text>
+<!-- line header -->
+<rect x="124" y="642" width="1352" height="36" rx="5" fill="#eef0e8"/>
+<text x="144" y="665" class="label">PRODUCT *</text><text x="520" y="665" class="label">QUANTITY *</text>
+<text x="760" y="665" class="label">UNIT PRICE · READ ONLY</text><text x="1080" y="665" class="label">LINE TOTAL · COMPUTED</text>
+<!-- line row 1 -->
+<rect x="124" y="690" width="350" height="46" rx="6" class="input"/><text x="140" y="719" class="body muted">Select product</text>
+<rect x="500" y="690" width="210" height="46" rx="6" class="input"/><text x="516" y="719" class="body">1</text>
+<rect x="736" y="690" width="280" height="46" rx="6" class="readonly"/><text x="752" y="719" class="body muted">Calculated from price history</text>
+<rect x="1042" y="690" width="260" height="46" rx="6" class="readonly"/><text x="1058" y="719" class="body muted">Computed total</text>
+<text x="1390" y="719" class="body" fill="#c85a54">Remove</text>
+<!-- line row 2 -->
+<rect x="124" y="752" width="350" height="46" rx="6" class="input"/><text x="140" y="781" class="body muted">Select product</text>
+<rect x="500" y="752" width="210" height="46" rx="6" class="input"/><text x="516" y="781" class="body">—</text>
+<rect x="736" y="752" width="280" height="46" rx="6" class="readonly"/><text x="752" y="781" class="body muted">Auto-filled</text>
+<rect x="1042" y="752" width="260" height="46" rx="6" class="readonly"/><text x="1058" y="781" class="body muted">Auto-calculated</text>
+<text x="1390" y="781" class="body" fill="#c85a54">Remove</text>
+<rect x="124" y="824" width="184" height="40" rx="7" class="outline"/>
+<text x="216" y="850" class="body" text-anchor="middle" font-weight="700">+ Add product line</text>
+<line x1="124" y1="883" x2="1476" y2="883" class="line"/>
+<text x="1110" y="919" class="body muted">Grand total</text>
+<text x="1472" y="922" font-size="23" font-weight="700" text-anchor="end">₱ —</text>
+<text x="124" y="923" class="small muted">Totals are calculated from the product lines.</text>
+<!-- bottom actions -->
+<rect x="1122" y="975" width="150" height="44" rx="7" class="outline"/>
+<text x="1197" y="1003" class="body" text-anchor="middle" font-weight="700">Cancel</text>
+<rect x="1290" y="975" width="186" height="44" rx="7" class="btn"/>
+<text x="1383" y="1003" class="btntext" text-anchor="middle">Save sale</text>
+<text x="96" y="1038" class="tiny muted">Permission-based actions · Required fields marked * · Transaction number cannot be edited</text>
+</svg>
