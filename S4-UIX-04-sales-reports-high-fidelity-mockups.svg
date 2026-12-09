@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320">
+<defs>
+<style>
+text{font-family:Inter,Arial,sans-serif;fill:#252a26}
+.muted{fill:#6b726c}.forest{fill:#26382e}.sage{fill:#4a6b57}.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.25px;fill:#4a6b57}
+.title{font-size:25px;font-weight:650;letter-spacing:-.5px}.h2{font-size:15px;font-weight:650}.body{font-size:11px}.small{font-size:9px}.tiny{font-size:8px}
+.panel{fill:#fff;stroke:#e2e3d9;stroke-width:1}.field{fill:#fff;stroke:#d9ddd4;stroke-width:1}.soft{fill:#f3f4ed}.btn{fill:#4a6b57}.btntext{fill:#fff;font-size:10px;font-weight:650}
+.line{stroke:#e7e9e2;stroke-width:1}.navtxt{font-size:10px;fill:#4d544f}.navactive{fill:#dce8dc}.pill{fill:#e7f1e8}.pilltxt{fill:#365a42;font-size:8px;font-weight:650}
+</style>
+</defs>
+<rect width="1800" height="1320" fill="#eef0e9"/>
+<text x="48" y="40" class="eyebrow">HOPE, INC. ERP · SPRINT 4 · S4-UIX-04</text>
+<text x="48" y="76" class="title">High-fidelity Sales and Reports mockups</text>
+<text x="48" y="98" class="body muted">Desktop application screens · Existing information architecture and functionality</text>
+
+<!-- SALES SCREEN -->
+<rect x="40" y="130" width="840" height="1130" rx="13" fill="#fff" stroke="#dfe3d9" stroke-width="1.5"/>
+<rect x="40" y="130" width="840" height="54" rx="13" fill="#fff"/>
+<rect x="40" y="171" width="840" height="13" fill="#fff"/>
+<rect x="40" y="130" width="176" height="1130" rx="13" fill="#fff"/>
+<rect x="204" y="130" width="12" height="1130" fill="#fff"/>
+<line x1="216" y1="130" x2="216" y2="1260" class="line"/>
+<rect x="60" y="149" width="29" height="29" rx="7" class="forest"/>
+<text x="74.5" y="168" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">H</text>
+<text x="98" y="160" font-size="12" font-weight="700">Hope, Inc.</text>
+<text x="98" y="174" class="tiny muted">ERP WORKSPACE</text>
+<text x="60" y="217" class="eyebrow">WORKSPACE</text>
+<text x="76" y="252" class="navtxt">◫  Dashboard</text>
+<rect x="54" y="266" width="148" height="35" rx="7" class="navactive"/>
+<text x="76" y="288" class="navtxt" font-weight="700" fill="#26382e">▤  Sales</text>
+<text x="76" y="326" class="navtxt">▦  Customers</text>
+<text x="76" y="364" class="navtxt">▧  Products</text>
+<text x="76" y="402" class="navtxt">▤  Reports</text>
+<text x="60" y="1178" class="tiny muted">HOPE, INC. ERP</text>
+<line x1="60" y1="1156" x2="194" y2="1156" class="line"/>
+<text x="60" y="1203" class="small" font-weight="600">Signed-in user</text>
+<text x="60" y="1219" class="tiny muted">Role-based access</text>
+<!-- top bar -->
+<line x1="216" y1="184" x2="880" y2="184" class="line"/>
+<text x="240" y="165" class="small muted">Workspace  /  Sales</text>
+<circle cx="830" cy="157" r="14" fill="#eef0e8"/><text x="830" y="161" class="small" text-anchor="middle">JD</text>
+<!-- sales content -->
+<text x="244" y="226" class="eyebrow">SALES MANAGEMENT</text>
+<text x="244" y="261" class="title">Sales</text>
+<text x="244" y="282" class="body muted">Transactions with traceable details and calculated totals.</text>
+<rect x="736" y="236" width="118" height="38" rx="7" class="btn"/>
+<text x="795" y="260" class="btntext" text-anchor="middle">＋ New sale</text>
+<!-- toolbar -->
+<rect x="244" y="311" width="350" height="38" rx="7" class="field"/>
+<circle cx="263" cy="330" r="6" fill="none" stroke="#89918a" stroke-width="1.3"/><line x1="267" y1="334" x2="272" y2="339" stroke="#89918a" stroke-width="1.3"/>
+<text x="282" y="334" class="small muted">Search transaction or customer</text>
+<rect x="622" y="311" width="232" height="38" rx="7" fill="#f3f4ed"/>
+<rect x="785" y="315" width="65" height="30" rx="5" fill="#fff" stroke="#e2e3d9"/>
+<text x="658" y="334" class="small muted">Active</text><text x="726" y="334" class="small muted">Inactive</text><text x="818" y="334" class="small" text-anchor="middle" font-weight="700">All</text>
+<!-- table -->
+<rect x="244" y="369" width="610" height="508" rx="9" class="panel"/>
+<rect x="244" y="369" width="610" height="43" rx="9" class="soft"/>
+<rect x="244" y="401" width="610" height="11" class="soft"/>
+<text x="260" y="395" class="small" font-weight="700">TRANSACTION NUMBER</text>
+<text x="405" y="395" class="small" font-weight="700">SALES DATE</text>
+<text x="494" y="395" class="small" font-weight="700">CUSTOMER</text>
+<text x="604" y="395" class="small" font-weight="700">EMPLOYEE</text>
+<text x="730" y="395" class="small" font-weight="700">TOTAL</text>
+
+<line x1="244" y1="465" x2="854" y2="465" class="line"/>
+<text x="260" y="447" class="small">S-2026-000123</text><text x="405" y="447" class="small">12/02/2026</text><text x="494" y="447" class="small">Sample Customer</text><text x="604" y="447" class="small">Alex Santos</text><text x="730" y="447" class="small" font-weight="650">₱ 18,500.00</text><text x="816" y="447" class="small sage">View</text>
+<line x1="244" y1="518" x2="854" y2="518" class="line"/>
+<text x="260" y="500" class="small">S-2026-000122</text><text x="405" y="500" class="small">12/01/2026</text><text x="494" y="500" class="small">North Trading</text><text x="604" y="500" class="small">Jamie Cruz</text><text x="730" y="500" class="small" font-weight="650">₱ 12,250.00</text><text x="816" y="500" class="small sage">View</text>
+<line x1="244" y1="571" x2="854" y2="571" class="line"/>
+<text x="260" y="553" class="small">S-2026-000121</text><text x="405" y="553" class="small">11/29/2026</text><text x="494" y="553" class="small">Metro Supplies</text><text x="604" y="553" class="small">Alex Santos</text><text x="730" y="553" class="small" font-weight="650">₱ 8,900.00</text><text x="816" y="553" class="small sage">View</text>
+<line x1="244" y1="624" x2="854" y2="624" class="line"/>
+<text x="260" y="606" class="small">S-2026-000120</text><text x="405" y="606" class="small">11/28/2026</text><text x="494" y="606" class="small">Sample Customer</text><text x="604" y="606" class="small">Jamie Cruz</text><text x="730" y="606" class="small" font-weight="650">₱ 6,400.00</text><text x="816" y="606" class="small sage">View</text>
+<line x1="244" y1="677" x2="854" y2="677" class="line"/>
+<text x="260" y="659" class="small">S-2026-000119</text><text x="405" y="659" class="small">11/26/2026</text><text x="494" y="659" class="small">North Trading</text><text x="604" y="659" class="small">Alex Santos</text><text x="730" y="659" class="small" font-weight="650">₱ 4,750.00</text><text x="816" y="659" class="small sage">View</text>
+<line x1="244" y1="730" x2="854" y2="730" class="line"/>
+<text x="260" y="712" class="small">S-2026-000118</text><text x="405" y="712" class="small">11/25/2026</text><text x="494" y="712" class="small">Metro Supplies</text><text x="604" y="712" class="small">Jamie Cruz</text><text x="730" y="712" class="small" font-weight="650">₱ 3,200.00</text><text x="816" y="712" class="small sage">View</text>
+<text x="260" y="846" class="small muted">Showing sample rows for visual reference only</text>
+<line x1="244" y1="827" x2="854" y2="827" class="line"/>
+<text x="260" y="860" class="small muted">Records per page · Previous · Next</text>
+<!-- lower note -->
+<rect x="244" y="901" width="610" height="118" rx="9" fill="#fff" stroke="#e2e3d9"/>
+<text x="264" y="931" class="h2">A consistent transaction record</text>
+<text x="264" y="956" class="small muted">Generated transaction numbers cannot be edited or reused.</text>
+<text x="264" y="979" class="small muted">New Sale creates the header and product lines together. Edit recalculates</text>
+<text x="264" y="996" class="small muted">the total from saved line details. Delete makes a sale inactive.</text>
+<text x="244" y="1055" class="tiny muted">Note: Status and Stamp columns are admin-only in the current source.</text>
+<text x="244" y="1080" class="tiny muted">Sample values are illustrative placeholders, not live customer data.</text>
+<text x="244" y="1220" class="tiny muted">SCREEN 01 · SALES LIST</text>
+
+<!-- REPORTS SCREEN -->
+<rect x="920" y="130" width="840" height="1130" rx="13" fill="#fff" stroke="#dfe3d9" stroke-width="1.5"/>
+<rect x="920" y="130" width="176" height="1130" rx="13" fill="#fff"/>
+<rect x="1084" y="130" width="12" height="1130" fill="#fff"/>
+<line x1="1096" y1="130" x2="1096" y2="1260" class="line"/>
+<rect x="940" y="149" width="29" height="29" rx="7" class="forest"/>
+<text x="954.5" y="168" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">H</text>
+<text x="978" y="160" font-size="12" font-weight="700">Hope, Inc.</text><text x="978" y="174" class="tiny muted">ERP WORKSPACE</text>
+<text x="940" y="217" class="eyebrow">WORKSPACE</text>
+<text x="956" y="252" class="navtxt">◫  Dashboard</text>
+<text x="956" y="288" class="navtxt">▤  Sales</text>
+<text x="956" y="326" class="navtxt">▦  Customers</text>
+<text x="956" y="364" class="navtxt">▧  Products</text>
+<rect x="934" y="378" width="148" height="35" rx="7" class="navactive"/>
+<text x="956" y="400" class="navtxt" font-weight="700">▤  Reports</text>
+<line x1="1096" y1="184" x2="1760" y2="184" class="line"/>
+<text x="1120" y="165" class="small muted">Workspace  /  Reports</text>
+<circle cx="1710" cy="157" r="14" fill="#eef0e8"/><text x="1710" y="161" class="small" text-anchor="middle">JD</text>
+<text x="1124" y="226" class="eyebrow">BUSINESS INSIGHTS</text>
+<text x="1124" y="261" class="title">Reports</text>
+<text x="1124" y="282" class="body muted">Read-only views of your business. Choose the report, then view, print or save as PDF.</text>
+<!-- choose report card -->
+<rect x="1124" y="311" width="610" height="300" rx="10" class="panel"/>
+<text x="1148" y="347" class="h2">Choose a report</text>
+<text x="1148" y="369" class="small muted">Rank active transactions or customers by calculated sale totals.</text>
+<text x="1148" y="402" class="small" font-weight="650">REPORT</text>
+<rect x="1148" y="412" width="562" height="40" rx="6" class="field"/>
+<text x="1164" y="437" class="body">Top Sales — rank active transactions by sale total</text>
+<text x="1690" y="437" class="small muted">▾</text>
+<text x="1148" y="480" class="small" font-weight="650">FROM DATE</text><text x="1436" y="480" class="small" font-weight="650">TO DATE</text>
+<rect x="1148" y="490" width="270" height="40" rx="6" class="field"/><text x="1164" y="515" class="body muted">MM/DD/YYYY</text>
+<rect x="1436" y="490" width="274" height="40" rx="6" class="field"/><text x="1452" y="515" class="body muted">MM/DD/YYYY</text>
+<text x="1148" y="557" class="small" font-weight="650">TOP N</text>
+<rect x="1148" y="567" width="130" height="34" rx="6" class="field"/><text x="1164" y="589" class="body">10</text>
+<rect x="1300" y="565" width="124" height="38" rx="7" class="btn"/><text x="1362" y="589" class="btntext" text-anchor="middle">View Report</text>
+<rect x="1436" y="565" width="92" height="38" rx="7" class="field"/><text x="1482" y="589" class="small" text-anchor="middle">Print</text>
+<rect x="1540" y="565" width="170" height="38" rx="7" class="field"/><text x="1625" y="589" class="small" text-anchor="middle">Save as PDF</text>
+<!-- preview -->
+<rect x="1124" y="631" width="610" height="466" rx="10" class="panel"/>
+<text x="1148" y="666" class="eyebrow">REPORT PREVIEW · READ ONLY</text>
+<text x="1148" y="698" class="h2">Hope, Inc. ERP</text>
+<text x="1148" y="722" font-size="18" font-weight="650">Top Sales</text>
+<text x="1148" y="743" class="small muted">From the beginning · To today · Top 10</text>
+<rect x="1148" y="766" width="562" height="39" rx="5" class="soft"/>
+<text x="1160" y="790" class="small" font-weight="700">RANK</text><text x="1200" y="790" class="small" font-weight="700">TRANSACTION</text><text x="1345" y="790" class="small" font-weight="700">SALES DATE</text><text x="1452" y="790" class="small" font-weight="700">CUSTOMER</text><text x="1610" y="790" class="small" font-weight="700">TOTAL</text>
+<line x1="1148" y1="851" x2="1710" y2="851" class="line"/>
+<text x="1160" y="831" class="small">1</text><text x="1200" y="831" class="small">S-2026-000123</text><text x="1345" y="831" class="small">12/02/2026</text><text x="1452" y="831" class="small">Sample Customer</text><text x="1610" y="831" class="small" font-weight="650">₱ 18,500</text>
+<line x1="1148" y1="897" x2="1710" y2="897" class="line"/>
+<text x="1160" y="877" class="small">2</text><text x="1200" y="877" class="small">S-2026-000122</text><text x="1345" y="877" class="small">12/01/2026</text><text x="1452" y="877" class="small">North Trading</text><text x="1610" y="877" class="small" font-weight="650">₱ 12,250</text>
+<line x1="1148" y1="943" x2="1710" y2="943" class="line"/>
+<text x="1160" y="923" class="small">3</text><text x="1200" y="923" class="small">S-2026-000121</text><text x="1345" y="923" class="small">11/29/2026</text><text x="1452" y="923" class="small">Metro Supplies</text><text x="1610" y="923" class="small" font-weight="650">₱ 8,900</text>
+<line x1="1148" y1="989" x2="1710" y2="989" class="line"/>
+<text x="1148" y="1023" class="small muted">Report totals are calculated from active transactions.</text>
+<text x="1710" y="1023" class="small" font-weight="700" text-anchor="end">TOTAL  ₱ 39,650</text>
+<text x="1124" y="1138" class="small muted">Current implementation: Top Sales and Top Customers; Print opens browser print; Save as PDF uses the print dialog.</text>
+<text x="1124" y="1162" class="tiny muted">Illustrative sample rows only. Do not use these values as production data.</text>
+<text x="1124" y="1220" class="tiny muted">SCREEN 02 · REPORTS</text>
+</svg>
