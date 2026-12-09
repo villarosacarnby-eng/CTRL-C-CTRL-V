@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs><style>
+.title{font:700 27px Inter,Arial,sans-serif;fill:#172440}.sub{font:14px Inter,Arial,sans-serif;fill:#77766f}.h{font:600 15px Inter,Arial,sans-serif;fill:#172440}.body{font:13px Inter,Arial,sans-serif;fill:#34435d}.muted{font:12px Inter,Arial,sans-serif;fill:#77766f}.tiny{font:11px Inter,Arial,sans-serif;fill:#77766f}.btn{font:600 12px Inter,Arial,sans-serif;fill:#fff}.tab{font:600 13px Inter,Arial,sans-serif;fill:#34435d}.label{font:600 11px Inter,Arial,sans-serif;fill:#77766f;letter-spacing:.4px}.line{stroke:#e2e5ea;stroke-width:1}.card{fill:#fff;stroke:#e2e5ea;stroke-width:1}.nav{fill:#102044}.navtxt{font:13px Inter,Arial,sans-serif;fill:#dce4f2}.active{fill:#fff;font-weight:700}
+</style></defs>
+<rect width="1600" height="1120" fill="#f5f3ee"/>
+<text x="56" y="52" class="title">S3-UIX-02 · Employee list and profile wireframes</text><text x="56" y="78" class="sub">Low-fidelity layout based on the existing Hope, Inc. ERP HR pages and current employee/job-history fields.</text>
+<!-- left artboard -->
+<text x="56" y="128" class="h">01 · Employee list</text>
+<rect x="56" y="150" width="720" height="900" rx="12" fill="#fff" stroke="#d9dde4"/>
+<rect x="56" y="150" width="720" height="58" rx="12" fill="#102044"/><rect x="56" y="196" width="720" height="12" fill="#102044"/>
+<text x="80" y="185" class="active">HOPE, INC.</text><text x="610" y="185" class="navtxt">Dashboard　 HR　 Reports</text>
+<text x="88" y="252" class="tiny">HUMAN RESOURCES</text><text x="88" y="284" class="title">Human Resources</text><text x="88" y="308" class="sub">Employee records, roles and organizational history.</text>
+<rect x="615" y="264" width="130" height="38" rx="6" fill="#173963"/><text x="640" y="288" class="btn">+ Add employee</text>
+<line x1="88" y1="332" x2="744" y2="332" class="line"/>
+<text x="102" y="365" class="tab">Employees</text><text x="222" y="365" class="muted">Jobs</text><text x="280" y="365" class="muted">Departments</text><rect x="94" y="376" width="78" height="3" fill="#d18408"/>
+<rect x="88" y="400" width="390" height="42" rx="6" fill="#fff" stroke="#d9dde4"/><circle cx="108" cy="420" r="6" fill="none" stroke="#77766f"/><line x1="112" y1="424" x2="117" y2="429" stroke="#77766f"/><text x="128" y="425" class="muted">Search employee number or name</text>
+<rect x="520" y="400" width="224" height="42" rx="6" fill="#f5f3ee" stroke="#e2e5ea"/><text x="538" y="425" class="body">Active　 Inactive　 All</text>
+<rect x="88" y="464" width="656" height="430" rx="7" class="card"/>
+<rect x="88" y="464" width="656" height="48" rx="7" fill="#f7f8fa"/><text x="104" y="493" class="label">EMPLOYEE NO.</text><text x="205" y="493" class="label">FIRST NAME</text><text x="300" y="493" class="label">LAST NAME</text><text x="394" y="493" class="label">HIRE DATE</text><text x="490" y="493" class="label">SEPARATION</text><text x="590" y="493" class="label">STATUS</text>
+<g class="body"><text x="104" y="548">EMP-001</text><text x="205" y="548">Alex</text><text x="300" y="548">Reyes</text><text x="394" y="548">Jan 12, 2024</text><text x="490" y="548">—</text><text x="590" y="548">Active</text>
+<text x="104" y="610">EMP-002</text><text x="205" y="610">Jamie</text><text x="300" y="610">Santos</text><text x="394" y="610">Mar 03, 2023</text><text x="490" y="610">—</text><text x="590" y="610">Active</text>
+<text x="104" y="672">EMP-003</text><text x="205" y="672">Taylor</text><text x="300" y="672">Cruz</text><text x="394" y="672">Aug 18, 2021</text><text x="490" y="672">Jun 30, 2025</text><text x="590" y="672">Inactive</text>
+<text x="104" y="734">EMP-004</text><text x="205" y="734">Morgan</text><text x="300" y="734">Garcia</text><text x="394" y="734">Feb 10, 2025</text><text x="490" y="734">—</text><text x="590" y="734">Active</text></g>
+<g class="line"><line x1="88" y1="575" x2="744" y2="575"/><line x1="88" y1="637" x2="744" y2="637"/><line x1="88" y1="699" x2="744" y2="699"/><line x1="88" y1="761" x2="744" y2="761"/></g>
+<text x="104" y="858" class="muted">View employee details / Job history →</text><line x1="88" y1="912" x2="744" y2="912" class="line"/><text x="104" y="940" class="muted">Showing 1–4 of 4 records</text><text x="610" y="940" class="muted">‹ Previous　 Next ›</text>
+<rect x="88" y="968" width="656" height="54" rx="6" fill="#f7f8fa" stroke="#e2e5ea"/><text x="104" y="991" class="muted">Note: Separation date cannot precede hire date. Job and salary changes are kept in Job History.</text>
+<!-- right artboard -->
+<text x="824" y="128" class="h">02 · Employee profile / job history</text>
+<rect x="824" y="150" width="720" height="900" rx="12" fill="#fff" stroke="#d9dde4"/>
+<rect x="824" y="150" width="720" height="58" rx="12" fill="#102044"/><rect x="824" y="196" width="720" height="12" fill="#102044"/><text x="848" y="185" class="active">HOPE, INC.</text><text x="1378" y="185" class="navtxt">Dashboard　 HR</text>
+<text x="856" y="252" class="tiny">HUMAN RESOURCES / EMPLOYEES / JOB HISTORY</text><text x="856" y="284" class="title">Job history</text><text x="856" y="308" class="sub">Review an employee’s current assignment and previous job records.</text>
+<rect x="1370" y="264" width="146" height="38" rx="6" fill="#173963"/><text x="1392" y="288" class="btn">+ Add job history</text>
+<rect x="856" y="340" width="656" height="204" rx="8" class="card"/><text x="880" y="374" class="h">Alex Reyes</text><text x="880" y="397" class="muted">EMP-001 · Employee profile</text>
+<text x="880" y="435" class="label">SELECT EMPLOYEE</text><rect x="880" y="448" width="608" height="40" rx="5" fill="#fff" stroke="#d9dde4"/><text x="896" y="473" class="body">EMP-001 · Alex Reyes　　　　　　　　　　　　　　⌄</text>
+<rect x="880" y="504" width="608" height="26" rx="4" fill="#f7f8fa"/><text x="892" y="522" class="body">Current assignment: JOB-02 · HR Officer — Human Resources · PHP 480,000 / year</text>
+<text x="856" y="586" class="h">Job history</text><text x="856" y="609" class="sub">Assignments are ordered by effective date, newest first.</text>
+<rect x="856" y="632" width="656" height="300" rx="8" class="card"/><rect x="856" y="632" width="656" height="48" rx="8" fill="#f7f8fa"/><text x="874" y="661" class="label">EFFECTIVE DATE</text><text x="1000" y="661" class="label">JOB</text><text x="1154" y="661" class="label">DEPARTMENT</text><text x="1305" y="661" class="label">SALARY / YEAR</text><text x="1435" y="661" class="label">STATUS</text>
+<g class="body"><text x="874" y="718">Feb 01, 2025</text><text x="1000" y="718">JOB-02 · HR Officer</text><text x="1154" y="718">Human Resources</text><text x="1305" y="718">PHP 480,000</text><text x="1435" y="718">Active</text><text x="874" y="782">Jun 15, 2023</text><text x="1000" y="782">JOB-01 · Assistant</text><text x="1154" y="782">Administration</text><text x="1305" y="782">PHP 360,000</text><text x="1435" y="782">Inactive</text></g>
+<line x1="856" y1="744" x2="1512" y2="744" class="line"/><line x1="856" y1="808" x2="1512" y2="808" class="line"/><text x="874" y="894" class="muted">Actions: View / Edit / Delete (shown only when the account has the matching right)</text>
+<rect x="856" y="952" width="656" height="70" rx="7" fill="#f7f8fa" stroke="#e2e5ea"/><text x="876" y="979" class="body">Access note</text><text x="876" y="1001" class="muted">Job history and salary details require the separately granted “View Job History” right.</text>
+</svg>
