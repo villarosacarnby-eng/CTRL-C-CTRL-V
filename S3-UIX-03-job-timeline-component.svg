@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100">
+<defs>
+  <style>
+    .ui{font-family:Inter,Arial,sans-serif}.ink{fill:#252a26}.muted{fill:#6b726c}.forest{fill:#26382e}.sage{fill:#4a6b57}.line{stroke:#e2e3d9}.small{font-size:13px}.label{font-size:12px;font-weight:700;letter-spacing:.6px}.body{font-size:15px}.h1{font-size:30px;font-weight:700}.h2{font-size:19px;font-weight:700}.date{font-size:14px;font-weight:700}.card{fill:#fff;stroke:#e2e3d9;stroke-width:1.4}
+  </style>
+</defs>
+<rect width="1440" height="1100" fill="#f6f6f0"/>
+<!-- header -->
+<rect width="1440" height="76" fill="#26382e"/>
+<text x="72" y="47" class="ui" font-size="23" font-weight="700" fill="#fff">HOPE, INC.</text>
+<text x="245" y="47" class="ui" font-size="14" fill="#dce8dc">ERP WORKSPACE</text>
+<text x="1250" y="46" class="ui" font-size="14" fill="#fff">Administrator  ▾</text>
+<!-- sidebar -->
+<rect x="0" y="76" width="250" height="1024" fill="#fff"/>
+<text x="30" y="126" class="ui label muted">MAIN MENU</text>
+<text x="30" y="176" class="ui body ink">Dashboard</text>
+<rect x="14" y="198" width="222" height="44" rx="7" fill="#dce8dc"/>
+<rect x="14" y="198" width="4" height="44" rx="2" fill="#4a6b57"/>
+<text x="30" y="226" class="ui body forest" font-weight="700">Human Resources</text>
+<text x="48" y="273" class="ui small muted">Employees</text>
+<text x="48" y="309" class="ui small muted">Jobs</text>
+<text x="48" y="345" class="ui small muted">Departments</text>
+<text x="48" y="381" class="ui small forest" font-weight="700">Job history</text>
+<line x1="24" y1="414" x2="226" y2="414" stroke="#e2e3d9"/>
+<text x="30" y="454" class="ui body ink">Customers</text>
+<text x="30" y="496" class="ui body ink">Products</text>
+<text x="30" y="538" class="ui body ink">Sales</text>
+<!-- main content -->
+<text x="294" y="125" class="ui small muted">Human Resources  /  Employees  /  Job history</text>
+<text x="294" y="174" class="ui h1 ink">Job timeline</text>
+<text x="294" y="204" class="ui body muted">View an employee’s job and department changes over time.</text>
+<rect x="1180" y="143" width="188" height="44" rx="6" fill="#4a6b57"/>
+<text x="1274" y="171" text-anchor="middle" class="ui body" fill="#fff" font-weight="700">+ Add job history</text>
+<!-- employee selector -->
+<rect x="294" y="238" width="1074" height="118" rx="10" class="card"/>
+<text x="320" y="270" class="ui label muted">EMPLOYEE</text>
+<rect x="320" y="286" width="450" height="46" rx="6" fill="#fff" stroke="#cfd5ca"/>
+<text x="338" y="315" class="ui body ink">EMP-001  ·  Maria Santos</text>
+<text x="742" y="315" class="ui body muted">▾</text>
+<text x="820" y="270" class="ui label muted">EMPLOYEE STATUS</text>
+<rect x="820" y="286" width="90" height="30" rx="15" fill="#dce8dc"/>
+<text x="865" y="306" text-anchor="middle" class="ui small forest" font-weight="700">ACTIVE</text>
+<text x="320" y="342" class="ui small muted">Choose an employee to view their job history.</text>
+<!-- current assignment -->
+<rect x="294" y="380" width="1074" height="112" rx="10" fill="#eaf1e8" stroke="#cbdacb"/>
+<circle cx="330" cy="418" r="15" fill="#4a6b57"/>
+<path d="M323 418 l5 5 10 -11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="416" class="ui label forest">CURRENT ASSIGNMENT</text>
+<text x="360" y="447" class="ui h2 ink">JOB-03 · HR Officer</text>
+<text x="360" y="472" class="ui body muted">Human Resources  ·  ₱420,000 / year  ·  Since 01 Jun 2025</text>
+<!-- timeline heading -->
+<text x="294" y="548" class="ui h2 ink">Employment history</text>
+<text x="294" y="574" class="ui small muted">Records are arranged by effective date, newest first.</text>
+<!-- timeline vertical line -->
+<line x1="366" y1="622" x2="366" y2="1002" stroke="#b8c8b8" stroke-width="3"/>
+<!-- event 1 -->
+<circle cx="366" cy="648" r="10" fill="#4a6b57" stroke="#f6f6f0" stroke-width="4"/>
+<text x="294" y="653" text-anchor="end" class="ui date ink">01 JUN 2025</text>
+<rect x="410" y="606" width="958" height="142" rx="9" class="card"/>
+<rect x="432" y="625" width="108" height="25" rx="12" fill="#dce8dc"/>
+<text x="486" y="642" text-anchor="middle" class="ui small forest" font-weight="700">CURRENT</text>
+<text x="432" y="678" class="ui h2 ink">JOB-03 · HR Officer</text>
+<text x="432" y="704" class="ui body muted">Department: Human Resources</text>
+<text x="432" y="730" class="ui body ink">Annual salary: <tspan font-weight="700">₱420,000.00</tspan></text>
+<text x="1305" y="642" text-anchor="end" class="ui small muted">Effective date</text>
+<text x="1305" y="714" text-anchor="end" class="ui small muted">Status: Active</text>
+<!-- event 2 -->
+<circle cx="366" cy="810" r="10" fill="#fff" stroke="#8b9b8b" stroke-width="3"/>
+<text x="294" y="815" text-anchor="end" class="ui date ink">15 MAR 2023</text>
+<rect x="410" y="770" width="958" height="126" rx="9" class="card"/>
+<text x="432" y="803" class="ui h2 ink">JOB-02 · HR Assistant</text>
+<text x="432" y="830" class="ui body muted">Department: Human Resources</text>
+<text x="432" y="858" class="ui body ink">Annual salary: <tspan font-weight="700">₱300,000.00</tspan></text>
+<text x="1305" y="803" text-anchor="end" class="ui small muted">Effective date</text>
+<text x="1305" y="858" text-anchor="end" class="ui small muted">Status: Inactive</text>
+<!-- event 3 -->
+<circle cx="366" cy="955" r="10" fill="#fff" stroke="#8b9b8b" stroke-width="3"/>
+<text x="294" y="960" text-anchor="end" class="ui date ink">10 JAN 2022</text>
+<rect x="410" y="920" width="958" height="104" rx="9" class="card"/>
+<text x="432" y="954" class="ui h2 ink">JOB-01 · Office Staff</text>
+<text x="432" y="981" class="ui body muted">Department: Administration  ·  Annual salary: ₱240,000.00</text>
+<text x="1305" y="954" text-anchor="end" class="ui small muted">Status: Inactive</text>
+<!-- note -->
+<text x="294" y="1062" class="ui small muted">Design concept only · Salary is annual PHP · View, Add, Edit and Delete Job History require separately granted rights.</text>
+</svg>
